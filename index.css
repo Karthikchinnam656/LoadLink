@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .bg-logistics-hero {
+    background: linear-gradient(135deg, #0b223c 0%, #12345a 55%, #1c588d 100%);
+  }
+  .bg-logistics-soft {
+    background: linear-gradient(180deg, #f3f9fd 0%, #ffffff 55%, #f8fafc 100%);
+  }
+  .bg-highway-stripe {
+    background-image: repeating-linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.75) 0px,
+      rgba(255, 255, 255, 0.75) 28px,
+      transparent 28px,
+      transparent 56px
+    );
+  }
+}
+
+@keyframes highwayScroll {
+  0% {
+    background-position: 0 0;
+  }
+  100% {
+    background-position: -112px 0;
+  }
+}
+
+.animate-highway-stripe {
+  animation: highwayScroll 1.2s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-highway-stripe {
+    animation: none;
+  }
+}
