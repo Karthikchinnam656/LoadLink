@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+server/node_modules/
+client/node_modules/
+
+# Environment variables (never commit real secrets)
+.env
+*.env.local
+
+# Build outputs
+client/dist/
+dist/
+
+# Runtime uploads & local demo DB
+server/data/loadlink-db.json
+server/uploads/public/*
+server/uploads/private/*
+!server/uploads/public/.gitkeep
+!server/uploads/private/.gitkeep
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
